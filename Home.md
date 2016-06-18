@@ -14,5 +14,5 @@ You can find more information about behaviour trees [here](http://www.gamasutra.
 * To create a behaviour tree, right-click in the *Project Panel* and select *Create/Brainiac/Behaviour Tree*.
 * To open the behaviour tree, double-click the asset or select the asset and press "Open In Editor" in the inspector.
 
-See Also: [Behaviour Tree](BehaviourTree.md), [Behaviour Tree Editor](BehaviourTreeEditor.md), [AI Agent](AIAgent.md)
+See Also: [Behaviour Tree](BehaviourTree), [Behaviour Tree Editor](BehaviourTreeEditor), [AI Agent](AIAgent)
 			
