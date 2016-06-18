@@ -79,4 +79,4 @@ This node will continue to reprocess its child as long as the child returns *Suc
 # Constraints & Services
 Each node can have a list of constraints and services. Constraints are executed from top to bottom and if any constraints fails the node will be aborted. Services are executed from top to buttom after the node is ticked and can be used to add extra functionality to the node.
 
-See Also: [Behaviour Tree Editor](BehaviourTreeEditor.md), [AI Agent](AIAgent.md)
+See Also: [Behaviour Tree Editor](BehaviourTreeEditor), [AI Agent](AIAgent)
