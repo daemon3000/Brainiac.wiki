@@ -11,3 +11,6 @@ You can press the _Edit_ button to open the [Behaviour Tree Editor](BehaviourTre
 The _Blackboard_ is a place where you can store variables and then read(or write) those variables in you custom [_Behaviour Nodes_](BehaviourTree). Think of a _Blackboard_ as the agent's memory. When you add an _AIAgent_ component to a game-object, a _Blackboard_ component will be automatically added as well. You can't remove the _Blackboard_ component as long as an _AIAgent_ component is present.
 
 A _Blackboard_ can store any type of variable but in the _Inspector_ you can only add the following types of variables due to serialization limitations: **Boolean**, **Integer**, **Float**, **String**, **Vector2**, **Vector3**, **GameObject**, **UnityEngine.Object(for assets)**.
+
+
+See Also: [Behaviour Tree](BehaviourTree), [Behaviour Tree Editor](BehaviourTreeEditor), [Scripting](Scripting)
