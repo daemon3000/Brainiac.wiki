@@ -19,6 +19,8 @@ To copy a node, right-click on it to open the context menu and select **Copy** t
 To undo or redo an operation, right-click on an empty area of the canvas to open the context menu and select **Undo** or **Redo**.
 ### Breakpoints
 To set a breakpoint, right-click on a node to open the context menu and choose a breakpoint type from the **Breakpoint** sub-menu. You can have multiple breakpoints per node. Hitting a breakpoint will pause the editor.
+
+To remove all breakpoints, right-click on an empty area of the canvas to open the context menu and select **Delete All Breakpoints**.
 ### Navigating Subtrees And Node Groups
 To add a sub-tree, create a **Run Behaviour** node and assign a behaviour tree to it. To open a sub-tree, double-click on the **Run Behaviour** node or press the **Open** button in the inspector. To go back to the previous behaviour tree use the navigation bar at the top of the editor window.
 
