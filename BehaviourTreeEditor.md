@@ -8,7 +8,7 @@
 
 ## Workflow
 ### Selection
-To select a single node, left-click on it. To select multiple nodes, left-click in an empty are of the canvas and drag the selection box over the nodes you want to select. If you hold **Left Shift** and left-click on a _Composite_ or _Decorator_ node it will select the entire tree brach.
+To select a single node, left-click on it. To select multiple nodes, left-click in an empty area of the canvas and drag the selection box over the nodes you want to select. If you hold **Left Shift** and left-click on a _Composite_ or _Decorator_ node it will select the entire tree brach.
 ### Adding Nodes
 To add a new node, right-click on a _Composite_ or _Decorator_ node to open the context menu and choose a node type from the **Add Child** sub-menu.
 ### Deleting Nodes
