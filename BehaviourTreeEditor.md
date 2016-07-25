@@ -26,4 +26,32 @@ To add a sub-tree, create a **Run Behaviour** node and assign a behaviour tree t
 
 To expand a **Node Group** double-click on the node or press the **Expand** button in the inspector. To collapse a **Node Group** double-click the node again or press the **Collapse** button in the inspector.
 
-## Editing Node Properties
+## Constraints & Services
+For more information on what **Constraints** and **Services** are see this [page](BehaviourTree).
+
+### Constraints
+To add a new **Constraint** to a node, click on the _gear_ icon near the title of the node in the inspector panel and select a **Constraint** type from the **Add Constraint** sub-menu.
+
+![](https://dl.dropboxusercontent.com/u/98039700/brainiac/create_constraint.png)
+
+![](https://dl.dropboxusercontent.com/u/98039700/brainiac/constraint_inspector.png) ![](https://dl.dropboxusercontent.com/u/98039700/brainiac/constraint_inspector_collapse.png)
+
+1. Collapse/Expand - Clicking this foldout will hide or show the **Constraint**'s properties.
+2. Invert - If this toggle is enabled, the **Constraint**'s result will be inverted.
+3. Context Menu - Clicking this button will open up a context menu with the following options:
+    * Move Up - Moves the **Constraint** up one position in the stack. **Constraints** are executed from top to bottom.
+    * Move Down - Moves the **Constraint** down one position in the stack. **Constraints** are executed from top to bottom.
+    * Remove - Will delete the **Constraint**.
+
+### Services
+To add a new **Service** to a node, click on the _gear_ icon near the title of the node in the inspector panel and select a **Service** type from the **Add Service** sub-menu.
+
+![](https://dl.dropboxusercontent.com/u/98039700/brainiac/create_service.png)
+
+![](https://dl.dropboxusercontent.com/u/98039700/brainiac/service_inspector.png) ![](https://dl.dropboxusercontent.com/u/98039700/brainiac/service_inspector_collapse.png)
+
+1. Collapse/Expand - Clicking this foldout will hide or show the **Service**'s properties.
+2. Context Menu - Clicking this button will open up a context menu with the following options:
+    * Move Up - Moves the **Service** up one position in the stack. **Services** are executed from top to bottom.
+    * Move Down - Moves the **Service** down one position in the stack. **Services** are executed from top to bottom.
+    * Remove - Will delete the **Service**.
