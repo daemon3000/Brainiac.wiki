@@ -2,7 +2,7 @@
 The _AIAgent_ component is responsible for running the _Behaviour Tree_(assuming the update mode is not set to _Manual_).
 * Behaviour Tree - A reference to a behaviour tree asset.
 * Body - The root game-object of the character.
-* Update Mode - Controls how the Behaviour Tree will be updated. You have three choices: **Every Frame**, **At Interval** or **Manual**. If you set the update mode to **Manual** you will need to call the [_AIAgent.Tick_](Scripting) method from a custom script.
+* Update Mode - Controls how the Behaviour Tree will be updated. You have three choices: **Every Frame**, **At Interval** or **Manual**. If you set the update mode to **Manual** you will need to call the **AIAgent.Tick** method from a custom script.
 
 If the _Debug_ mode is on the game will be paused when the Behaviour Tree hits a [breakpoint](BehaviourTreeEditor).
 You can press the _Edit_ button to open the [Behaviour Tree Editor](BehaviourTreeEditor).
