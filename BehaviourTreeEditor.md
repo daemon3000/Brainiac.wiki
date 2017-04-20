@@ -1,5 +1,5 @@
 ## Editor Layout
-![](https://dl.dropboxusercontent.com/u/98039700/brainiac/brainiac_window.png)
+![](https://drive.google.com/uc?export=download&id=0B_OOorYkEbF_aHJLdEFVZlFrMlk)
 
 1. Navigation History - You can use it to "go back" when editing subtrees.
 2. Options Menu - Here you can create new behaviour trees, open existing ones or save the one you are currently editing.
@@ -32,9 +32,9 @@ For more information on what **Constraints** and **Services** are see this [page
 ### Constraints
 To add a new **Constraint** to a node, click on the _gear_ icon near the title of the node in the inspector panel and select a **Constraint** type from the **Add Constraint** sub-menu.
 
-![](https://dl.dropboxusercontent.com/u/98039700/brainiac/create_constraint.png)
+![](https://drive.google.com/uc?export=download&id=0B_OOorYkEbF_ZzZsZ2wyUnZUbUE)
 
-![](https://dl.dropboxusercontent.com/u/98039700/brainiac/constraint_inspector.png) ![](https://dl.dropboxusercontent.com/u/98039700/brainiac/constraint_inspector_collapse.png)
+![](https://drive.google.com/uc?export=download&id=0B_OOorYkEbF_aWI3cElPZjVMa1E) ![](https://drive.google.com/uc?export=download&id=0B_OOorYkEbF_Nm1SVk5lLXU2WkE)
 
 1. Collapse/Expand - Clicking this foldout will hide or show the **Constraint**'s properties.
 2. Invert - If this toggle is enabled, the **Constraint**'s result will be inverted.
@@ -46,9 +46,9 @@ To add a new **Constraint** to a node, click on the _gear_ icon near the title o
 ### Services
 To add a new **Service** to a node, click on the _gear_ icon near the title of the node in the inspector panel and select a **Service** type from the **Add Service** sub-menu.
 
-![](https://dl.dropboxusercontent.com/u/98039700/brainiac/create_service.png)
+![](https://drive.google.com/uc?export=download&id=0B_OOorYkEbF_SHF1ZDZpWjhoM3c)
 
-![](https://dl.dropboxusercontent.com/u/98039700/brainiac/service_inspector.png) ![](https://dl.dropboxusercontent.com/u/98039700/brainiac/service_inspector_collapse.png)
+![](https://drive.google.com/uc?export=download&id=0B_OOorYkEbF_VHZWN3JVbmFHT1k) ![](https://drive.google.com/uc?export=download&id=0B_OOorYkEbF_d3U0ZGM2OVEwaGc)
 
 1. Collapse/Expand - Clicking this foldout will hide or show the **Service**'s properties.
 2. Context Menu - Clicking this button will open up a context menu with the following options:
