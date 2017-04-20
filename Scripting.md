@@ -1,11 +1,11 @@
 ### How To
-* [Custom Action](Create Custom Action)
-* [Custom Composite](Create Custom Composite)
-* [Custom Decorator](Create Custom Decorator)
-* [Custom Constraint](Create Custom Constraint)
-* [Custom Service](Create Custom Service)
-* [Custom Inspector](Create Custom Inspector)
+* [Custom Action](CreateCustomAction)
+* [Custom Composite](CreateCustomComposite)
+* [Custom Decorator](CreateCustomDecorator)
+* [Custom Constraint](CreateCustomConstraint)
+* [Custom Service](CreateCustomService)
+* [Custom Inspector](CreateCustomInspector)
 
 ### Serialization
 * [Serialization](Serialization)
-* [Supported Types](Supported Types)
+* [Supported Types](SupportedTypes)
